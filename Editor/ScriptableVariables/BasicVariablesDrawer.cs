@@ -1,9 +1,11 @@
 ﻿using System;
 using NosyCore.ScriptableVariables;
-using UnityEditor;
-using UnityEditor.UIElements;
 using UnityEngine;
+#if UNITY_EDITOR
+using UnityEditor.UIElements;
+using UnityEditor;
 using UnityEngine.UIElements;
+#endif
 
 namespace NosyCore.Editor
 {
