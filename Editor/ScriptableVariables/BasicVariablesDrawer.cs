@@ -7,6 +7,7 @@ using UnityEngine.UIElements;
 
 namespace NosyCore.Editor
 {
+    #if UNITY_EDITOR
     internal static class SOVariableEditorUtils
     {
         internal static Label CreateBaseLabel()
@@ -190,4 +191,5 @@ namespace NosyCore.Editor
             return container;
         }
     }
+    #endif
 }
